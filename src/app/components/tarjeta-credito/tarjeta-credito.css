@@ -1,3 +1,11 @@
 i {
   cursor: pointer;
 }
+
+.green-icon {
+  color: #4caf50;
+}
+
+.red-icon {
+  color: #f44336;
+}

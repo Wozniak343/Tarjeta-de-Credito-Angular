@@ -1,0 +1,45 @@
+<div class="container mt-5">
+  <div class="row">
+    <div class="col-lg-8 offset-lg-2">
+      <div class="card">
+        <div class="card body">
+          <h3 class="titulo">Tarjeta de crédito</h3>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="row mt-4">
+    <div class="col-lg-6">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="titulo">Agregar Tarjeta</h5>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-6">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="titulo">Listado de Tarjetas</h5>
+          <table class="table">
+            <tbody>
+              @for (tarjeta of listaTarjetas; track $index) {
+                <tr>
+                  <td>{{ tarjeta.Titular }}</td>
+                  <td>{{ tarjeta.Numero }}</td>
+                  <td>{{ tarjeta.FechaExpiracion }}</td>
+                  <td>{{ tarjeta.CVV }}</td>
+                  <td>
+                    <i class="fa-regular fa-pen-to-square text-info icono-accion"></i>
+                  </td>
+                  <td>
+                    <i class="fa-solid fa-trash text-danger icono-accion"></i>
+                  </td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
